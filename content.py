@@ -103,7 +103,17 @@ PAGES.append(dict(
   <li>Le « sans huile » du marketing : un filet d'huile reste nécessaire pour que ça dore, et c'est très peu.</li>
 </ul>
 
-<h2>6. Combien ça coûte, en dirhams</h2>
+<h2>6. Le bruit, l'odeur et la place</h2>
+<p>Trois choses que les fiches ne disent pas et qui décident du quotidien.</p>
+<p><strong>Le bruit.</strong> Un air fryer souffle : comptez 55 à 65 dB selon les modèles, ce qui s'entend dans un salon mais reste supportable. Si vous cuisinez le soir dans un appartement, c'est un critère réel.</p>
+<p><strong>L'odeur.</strong> Un appareil neuf dégage une odeur de plastique chauffé les deux ou trois premières utilisations. C'est normal et ça disparaît. En revanche, une odeur persistante de brûlé après plusieurs mois signale un dépôt de graisse sur la résistance.</p>
+<p><strong>La place.</strong> Un air fryer a besoin d'air derrière et au-dessus : comptez 10 à 15 cm de dégagement. Posé contre un mur ou sous un placard, il évacue mal la chaleur et cuit moins bien. C'est la cause la plus fréquente des appareils qui « marchent moins bien » après quelques semaines.</p>
+
+<h2>7. La grille, l'accessoire qui change l'usage</h2>
+<p>Une grille supplémentaire, posée au-dessus de la première, permet de cuire deux étages : des légumes en dessous, une viande au-dessus. Cela double la capacité utile sans changer d'appareil, pour quelques dizaines de dirhams. Vérifiez qu'elle existe pour votre modèle avant d'acheter : toutes les marques ne la vendent pas séparément.</p>
+<p>Une plaque de silicone perforée évite que les petits morceaux tombent à travers la grille et facilite le lavage. Ce sont deux accessoires peu coûteux qui rendent l'appareil plus agréable, sans changer la cuisson.</p>
+
+<h2>8. Combien ça coûte, en dirhams</h2>
 <p>Les modèles compacts relevés le 23 décembre 2026 vont de 499 DH (Mellerware en promotion) à 1 499 DH (AEG 5 litres). Les formats familiaux de 6 à 8 litres vont de 1 099 à 1 999 DH. Le seul double panier relevé, un Taurus 9 litres, était à 1 399 DH au lieu de 2 399 DH.</p>
 
 <h2>7. Avant de payer, cinq vérifications</h2>
@@ -151,6 +161,14 @@ PAGES.append(dict(
 <p><strong>Le couple en appartement</strong> : un compact de 5 litres entre 790 et 1 030 DH couvre l'essentiel. Inutile de payer un 8 litres qui prendra la moitié du plan de travail.</p>
 <p><strong>La famille de quatre</strong> : un 6 à 8 litres entre 1 099 et 1 500 DH. C'est le segment où l'écart de prix se justifie le plus, parce que la capacité change vraiment l'usage.</p>
 <p><strong>La grande famille ou les deux plats simultanés</strong> : un double panier de 9 litres, relevé à 1 399 DH en promotion. C'est le plus encombrant et le plus lourd à laver, mais il évite de faire deux fournées.</p>
+
+<h2>Ce que coûte vraiment l'usage</h2>
+<p>Un air fryer de 1 700 W qui tourne vingt minutes consomme environ 0,5 kWh. À raison de quatre cuissons par semaine, cela reste modeste sur la facture. Le vrai coût, sur trois ans, c'est le remplacement éventuel du panier quand le revêtement s'écaille, et c'est là que le prix d'achat le plus bas peut coûter cher.</p>
+<p>Un modèle à 499 DH dont le panier ne se remplace pas durera ce que durera le revêtement. Un modèle à 999 DH dont le panier se vend au Maroc peut tenir deux fois plus longtemps. C'est le seul calcul qui compte au-delà de la première semaine.</p>
+
+<h2>Où acheter, selon ce que vous cherchez</h2>
+<p>Les grandes surfaces et Marjane Mall couvrent l'entrée et le milieu de gamme, avec des promotions fréquentes et un retrait possible. Les enseignes spécialisées en électroménager (Electroplanet, Electroplus) portent les marques établies et les modèles familiaux. Les boutiques en ligne plus petites (Electromall, Amkoy) sont souvent les moins chères sur les marques internationales, avec un service après-vente plus léger.</p>
+<p>Si vous achetez en ligne, vérifiez que la fiche indique la capacité, la puissance et la garantie. Une fiche qui ne donne que la capacité en litres n'est pas une fiche sérieuse.</p>
 
 <div class="note">
 <strong>Comment lire ce tableau</strong>
@@ -204,6 +222,14 @@ PAGES.append(dict(
 <h2>Le piège du « ça remplace tout »</h2>
 <p>Les fiches produit promettent souvent de tout faire : frire, griller, rôtir, cuire au four, décongeler. En pratique, un air fryer excelle sur les aliments secs et de taille moyenne, et déçoit sur les pâtes liquides, les grosses pièces, et tout ce qui demande une longue cuisson à température stable.</p>
 <p>La bonne question n'est donc pas « est-ce que ça remplace le four », mais « combien de fois par semaine est-ce que je cuisinerai quelque chose qui tient dans un tiroir de 5 litres ». Si la réponse est trois fois ou plus, l'appareil se rentabilise en confort.</p>
+
+<h2>Le cas du réchauffage et des restes</h2>
+<p>C'est un usage qu'on oublie et qui justifie souvent l'achat : réchauffer une pizza, des bricks, du pain ou un reste de poulet. En trois à cinq minutes, l'air fryer redonne du croustillant là où un micro-ondes ramollit. Pour un reste de riz ou un plat en sauce, en revanche, le micro-ondes reste plus adapté : l'air fryer dessèche.</p>
+<p>Si votre usage principal est de réchauffer des plats liquides ou du riz, l'appareil ne vous servira pas. Si c'est de rendre du croustillant à des aliments panés ou frits, il le fait mieux qu'un four, plus vite et sans préchauffage long.</p>
+
+<h2>Combien de temps pour amortir la dépense</h2>
+<p>Un air fryer de 5 litres à 999 DH remplace, disons, une chauffe de four par semaine. La différence de consommation est réelle mais modeste : quelques centaines de dirhams par an au mieux. L'achat ne s'amortit donc pas en argent, il s'amortit en temps et en confort : moins de préchauffage, moins de vaisselle, des cuissons plus rapides pour de petites quantités.</p>
+<p>C'est un point à assumer : ce n'est pas un appareil qui fait économiser, c'est un appareil qui fait gagner du temps. Le four reste nécessaire pour tout ce qui est large ou long.</p>
 
 <div class="note">
 <strong>Le calcul en une ligne</strong>
@@ -266,7 +292,20 @@ PAGES.append(dict(
   <li><strong>Ajouter deux à trois minutes</strong> quand le panier est bien rempli, sans augmenter la température : monter la température brûle l'extérieur avant que le centre soit cuit.</li>
 </ul>
 
-<h2>7. L'entretien, en trois gestes</h2>
+<h2>7. Nettoyer entre deux plats</h2>
+<p>Si vous enchaînez deux cuissons, inutile de laver le panier à fond : videz les miettes, essuyez le fond avec un papier absorbant, et remettez. Ce qui reste d'une cuisson à l'autre, ce sont les résidus secs qui brûlent et donnent un goût amer.</p>
+<p>En revanche, après une viande marinée ou du poisson, un rinçage rapide s'impose : les sucs et l'huile brûlent vite au deuxième passage et la fumée envahit la cuisine.</p>
+
+<h2>8. Cinq erreurs de débutant</h2>
+<ol>
+  <li><strong>Remplir le panier à ras bord.</strong> L'air ne circule plus et tout cuit à la vapeur.</li>
+  <li><strong>Ne pas préchauffer.</strong> Trois minutes font la différence sur les aliments panés et les frites.</li>
+  <li><strong>Mettre du fromage râpé sur le dessus.</strong> Il s'envole et brûle sur la résistance.</li>
+  <li><strong>Cuire une pâte liquide.</strong> Un gâteau ou un msemen coulant ne fonctionne pas.</li>
+  <li><strong>Laver le panier brûlant à l'eau froide.</strong> Le revêtement se décolle, et c'est irréversible.</li>
+</ol>
+
+<h2>9. L'entretien, en trois gestes</h2>
 <p>Vider et laver le panier après chaque usage, laisser refroidir avant de le plonger dans l'eau (un choc thermique voile le revêtement), et essuyer la résistance avec un chiffon doux quand elle est froide. Ne jamais gratter le panier avec de la paille de fer : c'est ce qui l'abîme le plus vite.</p>
 <p>Si le panier commence à accrocher malgré un lavage correct, le revêtement est usé : vérifiez le prix d'un panier de rechange avant de racheter un appareil.</p>
 
@@ -323,7 +362,14 @@ PAGES.append(dict(
 <p><strong>Le panier</strong> : c'est le poste qui décide. Un panier de rechange coûte souvent le tiers du prix de l'appareil, quand il existe. Sur un appareil à 799 DH dont le panier ne se vend pas, une griffe profonde dans le revêtement condamne l'appareil entier.</p>
 <p><strong>Le remplacement</strong> : un air fryer utilisé quatre fois par semaine tient en général trois à cinq ans, selon la qualité du revêtement et le soin au lavage. C'est la raison pour laquelle il vaut mieux un 999 DH dont les pièces se trouvent qu'un 1 499 DH introuvable dans deux ans.</p>
 
-<h2>8. La liste courte</h2>
+<h2>8. Le bruit et la place, à vérifier avant</h2>
+<p>Un air fryer souffle entre 55 et 65 dB : ce n'est pas un appareil silencieux. En appartement, cela s'entend depuis la pièce voisine. Si vous cuisinez tard, écoutez-le en magasin ou vérifiez les avis sur le bruit du modèle précis, pas sur la marque en général.</p>
+<p>Prévoyez aussi 10 à 15 cm de dégagement derrière et au-dessus : l'appareil évacue de l'air chaud par l'arrière. Coincé contre un mur ou sous un placard, il chauffe plus, cuit moins bien et vieillit plus vite.</p>
+
+<h2>9. Ce qu'il faut garder de la boîte</h2>
+<p>La facture, la notice et le carton pendant la durée de la garantie. Sur ces appareils, une panne de thermostat ou de résistance dans les six premiers mois est fréquente, et un échange se fait plus facilement avec l'emballage d'origine. Notez aussi la référence exacte du modèle : c'est elle qui permet de commander un panier de rechange deux ans plus tard.</p>
+
+<h2>10. La liste courte</h2>
 <ol>
   <li>Le panier est-il amovible, lavable au lave-vaisselle, et vendu séparément au Maroc ?</li>
   <li>La capacité correspond-elle au nombre de personnes à table ?</li>
