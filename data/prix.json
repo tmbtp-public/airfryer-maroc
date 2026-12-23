@@ -1,0 +1,122 @@
+{
+  "releve": "23 décembre 2026",
+  "note": "Prix en dirhams (MAD) relevés le 23 décembre 2026 sur des pages publiques de revendeurs marocains. Les promotions changent vite : vérifiez la fiche avant de commander. Le prix barré est celui affiché avant remise sur la même page.",
+  "items": [
+    {
+      "modele": "Echolink 5,5 L, 8 programmes",
+      "categorie": "compact",
+      "prix": 790,
+      "enseigne": "Marjane Mall",
+      "releve": "23/12/2026"
+    },
+    {
+      "modele": "Beko FRL2244B 3,9 L",
+      "categorie": "compact",
+      "prix": 890,
+      "enseigne": "Electromall (via leprix.ma)",
+      "releve": "23/12/2026"
+    },
+    {
+      "modele": "Techwood Digital 5,5 L, 1 700 W",
+      "categorie": "compact",
+      "prix": 999,
+      "enseigne": "Marjane Mall",
+      "releve": "23/12/2026"
+    },
+    {
+      "modele": "Haier HAF5P 5 L, 1 500 W",
+      "categorie": "compact",
+      "prix": 999,
+      "enseigne": "Electroplus (via leprix.ma)",
+      "releve": "23/12/2026"
+    },
+    {
+      "modele": "MGS AF0625A 5 L, 1 500 W",
+      "categorie": "compact",
+      "prix": 1030,
+      "enseigne": "Marjane Mall",
+      "releve": "23/12/2026"
+    },
+    {
+      "modele": "Mellerware MDFG55 1 400 W",
+      "categorie": "compact",
+      "prix": 499,
+      "enseigne": "Electroplanet",
+      "releve": "23/12/2026",
+      "prix_barre": 999
+    },
+    {
+      "modele": "AEG Digital 5 L noir",
+      "categorie": "compact",
+      "prix": 1499,
+      "enseigne": "Electroplanet",
+      "releve": "23/12/2026",
+      "prix_barre": 1799
+    },
+    {
+      "modele": "Solac Air Fry Digital 5 L",
+      "categorie": "compact",
+      "prix": 1299,
+      "enseigne": "Bricoma",
+      "releve": "23/12/2026"
+    },
+    {
+      "modele": "Revolution R-AF04 8 L, 1 800 W",
+      "categorie": "familial",
+      "prix": 1099,
+      "enseigne": "Marjane Mall",
+      "releve": "23/12/2026"
+    },
+    {
+      "modele": "Elexia ELX-AF 830 7,4 L",
+      "categorie": "familial",
+      "prix": 1199,
+      "enseigne": "Marjane Mall",
+      "releve": "23/12/2026"
+    },
+    {
+      "modele": "Lexical XXL 8 L tactile",
+      "categorie": "familial",
+      "prix": 1248.75,
+      "enseigne": "Marjane Mall",
+      "releve": "23/12/2026"
+    },
+    {
+      "modele": "Deutshman 6,2 L",
+      "categorie": "familial",
+      "prix": 1299,
+      "enseigne": "Marjane Mall",
+      "releve": "23/12/2026"
+    },
+    {
+      "modele": "Hisense H09AFBKS4S 8 L",
+      "categorie": "familial",
+      "prix": 1499,
+      "enseigne": "Electroplanet (via leprix.ma)",
+      "releve": "23/12/2026"
+    },
+    {
+      "modele": "Kenwood 7 L XXXL, 1 800 W",
+      "categorie": "familial",
+      "prix": 1899,
+      "enseigne": "Marjane Mall",
+      "releve": "23/12/2026"
+    },
+    {
+      "modele": "Taurus Air Fry Digital 360 XL",
+      "categorie": "familial",
+      "prix": 1999,
+      "enseigne": "Electroplanet",
+      "releve": "23/12/2026",
+      "prix_barre": 2199
+    },
+    {
+      "modele": "Taurus Air Fry Digital Duo 9 L",
+      "categorie": "double",
+      "prix": 1399,
+      "enseigne": "Electroplanet",
+      "releve": "23/12/2026",
+      "prix_barre": 2399
+    }
+  ]
+}
